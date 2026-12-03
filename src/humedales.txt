@@ -1,0 +1,11 @@
+# Archivo plano del sistema de humedales
+# H;id;nombre;ubicacion;area;estado
+# E;idHumedal;TIPO;nombre;nombreCientifico;cantidad;datoAdicional
+H;1;La Babilla;Sur de Cali;3.5;Bueno
+H;2;El Cisne;Norte de Cali;2.8;Regular
+H;3;Panamericano;Sur de Cali;5.0;Bueno
+H;4;Las Garzas;Sur de Cali;4.2;Regular
+H;5;Charco Azul;Oriente de Cali;6.0;Malo
+E;1;AVE;Garza blanca;Ardea alba;12;Carnivora
+E;1;FLORA;Buchon de agua;Eichhornia crassipes;30;Acuatica
+E;2;FAUNA;Iguana verde;Iguana iguana;4;Reptil
